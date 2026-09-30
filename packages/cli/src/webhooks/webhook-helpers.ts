@@ -1246,7 +1246,8 @@ export async function executeWebhook(
 				engineExecutionId,
 				toResponseExpectation(responseMode),
 			);
-			runData.engineV2Response = { executionId: engineExecutionId, responseMode };
+			runData.engineExecutionId = engineExecutionId;
+			runData.engineV2Response = { responseMode };
 		}
 
 		// Extract W3C trace context from webhook headers for OTEL propagation.
