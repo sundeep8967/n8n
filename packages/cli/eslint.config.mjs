@@ -363,7 +363,6 @@ export default defineConfig(
 		files: [
 			'./src/modules/instance-reporting.ee/instance-reporting-scheduler.service.ts',
 			'./src/services/pruning/executions-pruning.service.ts',
-			'./src/services/workflow-statistics-rollup.service.ts',
 		],
 		rules: { 'n8n-local-rules/no-on-leader-takeover': 'off' },
 	},
